@@ -1,0 +1,368 @@
+/* =====================
+   BASE
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f7f7f7;
+  color: #000;
+}
+
+main {
+  flex: 1;
+}
+
+/* =====================
+   HEADER
+===================== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  cursor: pointer;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  background: #f5b000;
+  border-radius: 50%;
+}
+
+.job {
+  color:#000000;
+}
+
+
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 8px 18px;
+  border-radius: 30px;
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease,
+              background-color 0.3s ease,
+              color 0.3s ease;
+}
+
+.nav-link:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.cv-link:hover { background: #f5b000; }
+.projets-link:hover { background: #ff3b1f;  }
+.contact-link:hover { background: #8ddede; }
+
+/* =====================
+   HERO
+===================== */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  padding: 100px 120px;
+}
+
+.photo img {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.content h1 {
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+.content h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  max-width: 420px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* =====================
+   BOUTONS RONDS
+===================== */
+.buttons {
+  display: flex;
+  gap: 25px;
+}
+
+.btn {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 1px solid #000; /* bordure noire */
+  font-size: 18px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 22px rgba(0,0,0,0.2);
+}
+
+.cv { background: #f5b000; }
+.projets { background: #ff3b1f; }
+.contact { background: #8ddede; }
+
+/* =====================
+   SECTIONS GÉNÉRALES
+===================== */
+.section {
+  padding: 80px 120px;
+  background: #f7f7f7;
+  border-radius: 20px;
+}
+
+/* animation JS */
+.hidden { display: none; }
+.show { display: block; }
+
+/* =====================
+   PROJETS
+===================== */
+.projets-section {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.projets-title {
+  font-size: 64px;
+}
+
+.projet {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 120px;
+  align-items: center;
+}
+
+.projet-text {
+  max-width: 520px;
+  line-height: 1.6;
+}
+
+.projet-image img {
+  width: 100%;
+  margin-bottom: 80px; /* espace entre les images */
+  border-radius: 12px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.projet-image img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* =====================
+   SECTION CONTACT
+===================== */
+.contact-section {
+  padding: 80px 120px;
+  background: #f7f7f7;
+  border-radius: 20px;
+}
+
+/* Flex pour aligner infos et formulaire exactement */
+.contact-container {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+/* Colonne gauche */
+.contact-left {
+  flex: 1;
+}
+
+.contact-left h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.contact-left p {
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.info-block {
+  margin-bottom: 25px;
+}
+
+/* Colonne droite */
+.contact-right {
+  flex: 1.2;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-row.full {
+  flex-direction: column;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+input, textarea {
+  padding: 12px;
+  border: 1.5px solid #000;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+}
+
+textarea {
+  min-height: 140px;
+  resize: none;
+}
+
+/* Bouton rond aligné en bas à droite */
+.send-btn {
+  align-self: flex-end;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: none;
+  background: #f4b000;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.send-btn:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 22px rgba(0,0,0,0.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .send-btn {
+    align-self: center;
+  }
+}
+
+/* =====================
+   FOOTER
+===================== */
+.footer {
+  border-top: 1px solid #ddd;
+  padding: 40px 60px;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 40px;
+}
+
+.footer-block h4 {
+  margin-bottom: 10px;
+}
+
+.footer-block p,
+.footer-block a {
+  text-decoration: none;
+  color: #000;
+  line-height: 1.6;
+}
+
+.footer-copy {
+  font-size: 13px;
+  color: #555;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    padding: 60px;
+    text-align: center;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .projet {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+.show {
+  display: block;
+}
+

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio - Mariama Niang</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <span class="dot"></span>
+    <strong id="hero-name">Mariama Niang</strong> <span class="job">Etudiante en Cybersécurité et infonuagique</span>
+  </div>
+  <nav class="menu">
+  <button class="nav-link cv-link" data-target="cv">CV</button>
+  <button class="nav-link projets-link" data-target="projets">Projets</button>
+  <button class="nav-link contact-link" data-target="contact">Contact</button>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="photo">
+    <img src="IMG_6400.JPG" alt="Portrait">
+  </div>
+
+  <div class="content">
+    <h1>Salut</h1>
+    <h3>À propos de moi</h3>
+    <p>
+      Etudiante en cybersécurité et  infonuagie, je m’intéresse à la protection des systèmes, à la gestion des infrastructures cloud et aux enjeux de la sécurité numérique. Curieuse et rigoureuse, je développe des compétences techniques tout en cultivant un esprit d’analyse et de communication.
+    </p>
+
+    <div class="buttons">
+      <button class="btn cv" data-target="cv">CV</button>
+      <button class="btn projets" data-target="projets">Projets</button>
+      <button class="btn contact" data-target="contact">Contact</button>
+    </div>
+  </div>
+</section>
+
+<section id="cv" class="section hidden">
+  <h2>Mon CV</h2>
+
+  <p>Vous pouvez consulter ou télécharger mon CV ci-dessous.</p>
+
+  <a href="CV Professionnel.pdf" class="download" target="_blank">
+    📄 Télécharger mon CV
+  </a>
+</section>
+
+
+<section id="projets" class="section hidden projets-section">
+
+  <h2 class="projets-title">Projets</h2>
+
+  <!-- PROJET 1 -->
+  <div class="projet">
+  <div class="projet-text">
+    <h3>UrgenceReno — Plateforme de services de plomberie</h3>
+    <p>
+      UrgenceReno est une entreprise de plomberie d’urgence proposant
+      une plateforme web permettant aux clients de soumettre des demandes
+      d’intervention 24/7.
+      Le projet intègre la gestion des services, la sécurisation des données
+      clients et l’hébergement infonuagique pour assurer disponibilité
+      et fiabilité.
+    </p>
+  </div>
+
+  <div class="projet-image">
+    <img src="6124a974c1eb.webp" alt="Projet UrgenceReno">
+  </div>
+</div>
+
+
+  <!-- PROJET 2 -->
+ <div class="projet ">
+  <div class="projet-text">
+    <h3>UnoMath — Jeu de cartes éducatif en ligne</h3>
+    <p>
+      UnoMath est une adaptation numérique du jeu de cartes UNO,
+      développée dans le cadre d’un projet de session en génie logiciel.
+      L’application Web permet de jouer en mode solo contre une
+      intelligence artificielle ou en multijoueur en temps réel.
+    </p>
+
+  </div>
+
+  <div class="projet-image">
+    <img src="Capture d’écran, le 2025-12-16 à 13.30.14.png" alt="Projet UnoMath">
+  </div>
+</div>
+
+  <!-- PROJET 3 -->
+ <div class="projet ">
+  <div class="projet-text">
+    <h3>Le chat Paresseux</h3>
+    <p>
+      UnoMath est une adaptation numérique du jeu de cartes UNO,
+      développée dans le cadre d’un projet de session en génie logiciel.
+      L’application Web permet de jouer en mode solo contre une
+      intelligence artificielle ou en multijoueur en temps réel.
+    </p>
+
+  </div>
+
+  <div class="projet-image">
+    <img src="photo chat.jpeg" alt="Projet Chat Paresseux">
+  </div>
+</div>
+
+</section>
+
+
+<section id="contact" class="section hidden contact-section">
+
+  <div class="contact-left">
+    <h2>Contact</h2>
+    <p class="subtitle">Nous avons hâte de vous lire</p>
+
+    <div class="contact-info">
+      <p><strong>Téléphone</strong><br>819-534-9258</p>
+      <p><strong>E-mail</strong><br>remymaniang03@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="contact-right">
+    <form class="contact-form"
+        id="contact-form"
+        action="https://formspree.io/f/xreelrpw"
+        method="POST"
+        onsubmit="showConfirmation(); return false;">
+
+
+      <div class="row">
+        <div>
+          <label>Prénom</label>
+          <input type="text" name="Prénom">
+        </div>
+
+        <div>
+          <label>Nom de famille</label>
+          <input type="text" name="Nom">
+        </div>
+      </div>
+
+      <div class="row">
+        <div>
+          <label>E-mail *</label>
+          <input type="email" name="Email" required>
+        </div>
+
+        <div>
+          <label>Objet</label>
+          <input type="text" name="Objet">
+        </div>
+      </div>
+
+      <label>Message</label>
+      <textarea name="Message" required></textarea>
+
+      <button type="submit" class="send-btn">Envoyer</button>
+
+      <p id="confirmation" class="confirmation">
+        ✔️ Merci ! Votre message est prêt à être envoyé.
+      </p>
+    </form>
+  </div>
+</section>
+  </main>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-block">
+      <h4>Téléphone</h4>
+      <p>819-534-9258</p>
+    </div>
+
+    <div class="footer-block">
+      <h4>E-mail</h4>
+      <p>remymaniang03@gmail.com</p>
+    </div>
+
+    <div class="footer-block">
+      <h4>Suivez-moi</h4>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/mariama-niang-3487b6391" aria-label="LinkedIn">LinKedIn</a>
+
+      </div>
+    </div>
+
+    <div class="footer-block footer-links">
+      <a href="#">Politique de confidentialité</a>
+      <a href="#">Mentions légales</a>
+      <a href="#">Politique de cookies</a>
+    </div>
+
+    <div class="footer-block footer-copy">
+      <p>© 2026 par Mariama Niang.<br>
+      Créé avec HTML, CSS & JS</p>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
